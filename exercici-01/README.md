@@ -27,9 +27,9 @@
 
 | Temperatura | Resposta 1 | Resposta 2 | Resposta 3 |
 | :- | :- | :- | :- |
-| 0 | | | |
-| 0.8 | | | |
-| 1.5 | | | |
+| 0 | Il·lustració| Estratègia | Estratègia |
+| 0.8 | Responsabilitat | Experimentació | Il·lustració |
+| 1.5 | Excepcionalitat | Eteròcton | Impenetrable |
 
 ## Segona prova: una pregunta amb una sola resposta
 
@@ -43,14 +43,17 @@
 
 | Temperatura | Resposta 1 | Resposta 2 | Resposta 3 |
 | :- | :- | :- | :- |
-| 0 | | | |
-| 1.5 | | | |
+| 0 | París | París | París |
+| 1.5 | París | París | París |
 
 ## Preguntes
 
 1. Mireu la taula 1. Les tres respostes amb temperatura 0 són iguals? Per què? Compteu les lletres de la paraula: en té més de 10? Que sempre surti la mateixa paraula vol dir que sigui correcta?
 
    **Resposta:**
+   no, nomes les dos ultimes. Perque
+   sí, nomes la paraula il·lustració te mes de 10 lletres
+   no, nomes que et dona la mateixa paraula perque per 
 
 2. Què passa quan pugeu la temperatura? Surten paraules diferents? N'hi ha alguna que no tingui més de 10 lletres o que no sembli una paraula real?
 

@@ -26,20 +26,23 @@
 
 | Llavor (seed) | Nom 1 | Nom 2 | Nom 3 | Són iguals? |
 | :- | :- | :- | :- | :- |
-| Cap (aleatòria) | | | | |
-| 42 | | | | |
+| Cap (aleatòria) | Simbiòtica de la Descalificació Algorítmica | Ortoquines Còsmics | Sinestesia de Bytes | no |
+| 42 | Bio-algoritmes de Cartxofes | Bio-algoritmes de Cartxofes | Bio-algoritmes de Cartxofes | sí |
 
 ## Preguntes
 
 1. Quan la llavor és la mateixa, els tres noms són iguals o diferents? Proveu ara una altra llavor (per exemple, `--seed 43`): surt el mateix nom?
 
    **Resposta:**
+   Els noms son iguals
 
 2. Penseu en una situació en què voldríeu obtenir exactament la mateixa resposta dues vegades (per exemple, per trobar un error en un programa). Quina?
 
    **Resposta:**
+   Per poder veure un error critic a l'hora d'executar un programa
 
 3. Compareu els vostres noms amb els d'una altra persona de la classe que hagi fet servir la mateixa llavor. Són iguals? Per què creieu que pot passar?
 
    **Resposta:**
+   Sí que son iguals, potser perque el model esta entrenat amb les mateixes dades i per aixo ens dona el mateix quan possem el seed igual, perque accedeix a les mateixes coses 
 

@@ -87,8 +87,12 @@ Deseu l'script `lab.py` a l'arrel del repositori (no en aquesta carpeta).
 1. Quants intents us han calgut? Quins errors ha comès el model (nom del model, paràmetres, lectura dels arguments...) i com els heu resolt?
 
    **Resposta:**
+   no ha posat bé el valor per decete de la --temperature, no ha fet que mostri l'ajuda i surti tot sense error. 
+   no mirava si s'habien passat arguments o no, aixi que si no es passen el programa peta. 
+   l'hi ha costat molt corretgir alguns errors de minuscules o majuscules
 
 2. Heu llegit el codi abans d'executar-lo? Per què és important entendre el que s'executa a l'ordinador, encara que l'hagi escrit un model?
 
    **Resposta:**
+   Per poder veure si realment esta fent el que necessitem
 

@@ -35,23 +35,30 @@
 
 | Configuració | temperature | top_k | top_p | Emojis diferents (de 15) |
 | :- | :- | :- | :- | :- |
-| A (referència) | 1 | 0 | 1 | |
-| B | 1 | 2 | 1 | |
-| C | 1 | 0 | 0.3 | |
-| D | 2.5 | 0 | 1 | |
-| E | 2.5 | 64 | 0.95 | |
+| A (referència) | 1 | 0 | 1 | 😄😊😊😊😂😊😄😊😊😊😊😊😂 |
+| B | 1 | 2 | 1 | 👍👍😊😂😂😊😊😊😂😊😂👍👍 |
+| C | 1 | 0 | 0.3 | 😂😊😊😊😊😊😂😊😊😊😊😊😊 |
+| D | 2.5 | 0 | 1 | 👍😂😊😂😂👍😊👍👍👍👍😂😂 |
+| E | 2.5 | 64 | 0.95 | 😊😊😄😄😊😊😊😂😄😊😊😊😊😂👍 |
 
 ## Preguntes
 
 1. Ordeneu A, B i C de més a menys varietat. Per què `top_k` 2 i `top_p` 0.3 redueixen el nombre d'emojis diferents?
 
    **Resposta:**
+   Nomes deixen que el model trii entre els mes probables, els emojis menys habituals queden descartats. Per aixo les respostes son mes repetitives. El top_p ha reduit els emojis diferents i ha concentrat mes les respostes en aquest: 😊. El top_k nomes limita les opcions de cada elecció.
 
 2. Quin valor de `top_k` hauria de tenir la configuració B perquè el model es comportés com si la temperatura fos 0? Per què?
 
    **Resposta:**
+   Hauria de tenir com a configuració top_k = 1. Amb aquest nomes es conserva el que te mes probabilitats a sortir, aixi que el model sempre tria el mateix, igual que passa amb temperatura 0. Sí nomes tenim un element, la temperatura no tindrá cap efecte.
 
 3. Compareu les configuracions D i E. Quants emojis diferents surten a cada una? Quin és l'emoji més inesperat o amb menys sentit com a resposta, i a quina configuració ha aparegut? Per què `top_k` i `top_p` ajuden a evitar respostes sense sentit quan la temperatura és alta?
 
    **Resposta:**
+   D: 👍 😂 😊
+   E: 😊 😄 😂 👍
+   L'emoji mes inesperat: en aquest cas amb les dades que teniem no surt cap emoji que sigui inesperat, però aquest: 👍 es el que es mes diferent als demes ja que no te cap cara.
+   Peqrue top_k i top_p ajuden: la temperatura alta aplana la distribució i fa que els elements poc probables tinguin mes opcions de sortir. Top_k i top_p fan que els elements mes inesperats no arribin a participar
+
 
