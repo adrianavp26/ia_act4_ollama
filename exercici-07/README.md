@@ -7,6 +7,7 @@ El **context** (`num_ctx`) és la «memòria de treball» del model: el nombre m
 **Predicció (abans de començar):** si el text és més llarg que el context, quina part creieu que oblidarà el model: el principi o el final?
 
 **La vostra predicció:**
+El principi
 
 ## Preparar els textos
 
@@ -57,8 +58,8 @@ El **context** (`num_ctx`) és la «memòria de treball» del model: el nombre m
 
 | Mida del text | `num_ctx` 2048 | `num_ctx` 8192 |
 | :- | :- | :- |
-| 1000 tokens | | |
-| 6000 tokens | | |
+| 1000 tokens | si | si |
+| 6000 tokens | no | si |
 
 Un context més gran gasta més memòria RAM. Si l'ordinador va just, genereu un text de 3000 tokens i proveu `num_ctx` 2048 i 4096 en lloc de 8192. Atenció: Ollama no accepta contextos inferiors a 2048 tokens (si demaneu 512, el puja a 2048). Podeu comprovar el context real amb `ollama ps` en un altre terminal (columna `CONTEXT`).
 
